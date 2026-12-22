@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [26.12.0] - 2026-12-22
+### Changed
+- rebuilt with the current Alpine 3.20 security updates (musl and others); same
+  Bitcoin Core v32.1
+
 ## [26.10.0] - 2026-10-28
 ### Changed
 - Updated Bitcoin client to v32.1

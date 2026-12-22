@@ -7,7 +7,8 @@ LABEL org.opencontainers.image.source="https://github.com/graphsense/btc-client"
 
 ARG UID=10000
 
-RUN apk --no-cache add make bash boost boost-program_options libevent libressl shadow && \
+RUN apk --no-cache upgrade && \
+    apk --no-cache add make bash boost boost-program_options libevent libressl shadow && \
     useradd -r -u $UID dockeruser &&  \
     mkdir -p /opt/graphsense/data && \
     chown -R dockeruser /opt/graphsense
